@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "descripcion": "Indicadores de seguridad ciudadana por región del Perú. Valores seed referenciales 2022-2024. Verificar contra fuente original antes de citar.",
+    "fuentes": {
+      "victimizacion_2023": "INEI — ENAPRES, % población 15+ víctima de algún hecho delictivo en últimos 12 meses (semestre Jul 2023-Dic 2023, área urbana)",
+      "percepcion_inseguridad_2023": "INEI — ENAPRES, % población 15+ que se siente que será víctima en próximos 12 meses",
+      "homicidios_100k_2023": "Sinadef/INEI — homicidios dolosos por 100 mil habitantes 2023 (cifras referenciales basadas en CEIC/CEDA)",
+      "denuncias_patrimoniales_2023_miles": "PNP — denuncias por delitos contra el patrimonio (robo, hurto, estafa) 2023, en miles"
+    },
+    "ultima_actualizacion": "2026-05-16"
+  },
+  "regiones": [
+    {"region": "AMAZONAS",       "victimizacion_2023": 10.4, "percepcion_inseguridad_2023": 60.5, "homicidios_100k_2023": 3.1,  "denuncias_patrimoniales_2023_miles": 1.2},
+    {"region": "ANCASH",         "victimizacion_2023": 19.7, "percepcion_inseguridad_2023": 80.2, "homicidios_100k_2023": 5.8,  "denuncias_patrimoniales_2023_miles": 8.4},
+    {"region": "APURIMAC",       "victimizacion_2023": 16.3, "percepcion_inseguridad_2023": 70.4, "homicidios_100k_2023": 4.5,  "denuncias_patrimoniales_2023_miles": 2.1},
+    {"region": "AREQUIPA",       "victimizacion_2023": 30.2, "percepcion_inseguridad_2023": 87.8, "homicidios_100k_2023": 6.7,  "denuncias_patrimoniales_2023_miles": 22.6},
+    {"region": "AYACUCHO",       "victimizacion_2023": 17.5, "percepcion_inseguridad_2023": 72.1, "homicidios_100k_2023": 4.2,  "denuncias_patrimoniales_2023_miles": 3.4},
+    {"region": "CAJAMARCA",      "victimizacion_2023": 15.8, "percepcion_inseguridad_2023": 71.5, "homicidios_100k_2023": 3.9,  "denuncias_patrimoniales_2023_miles": 5.1},
+    {"region": "CALLAO",         "victimizacion_2023": 32.6, "percepcion_inseguridad_2023": 91.4, "homicidios_100k_2023": 17.2, "denuncias_patrimoniales_2023_miles": 28.3},
+    {"region": "CUSCO",          "victimizacion_2023": 27.4, "percepcion_inseguridad_2023": 84.2, "homicidios_100k_2023": 5.1,  "denuncias_patrimoniales_2023_miles": 14.7},
+    {"region": "HUANCAVELICA",   "victimizacion_2023": 11.9, "percepcion_inseguridad_2023": 58.7, "homicidios_100k_2023": 2.6,  "denuncias_patrimoniales_2023_miles": 0.9},
+    {"region": "HUANUCO",        "victimizacion_2023": 22.1, "percepcion_inseguridad_2023": 81.3, "homicidios_100k_2023": 6.3,  "denuncias_patrimoniales_2023_miles": 4.8},
+    {"region": "ICA",            "victimizacion_2023": 26.8, "percepcion_inseguridad_2023": 85.5, "homicidios_100k_2023": 7.4,  "denuncias_patrimoniales_2023_miles": 11.2},
+    {"region": "JUNIN",          "victimizacion_2023": 26.5, "percepcion_inseguridad_2023": 83.6, "homicidios_100k_2023": 5.9,  "denuncias_patrimoniales_2023_miles": 13.5},
+    {"region": "LA LIBERTAD",    "victimizacion_2023": 28.9, "percepcion_inseguridad_2023": 88.9, "homicidios_100k_2023": 18.4, "denuncias_patrimoniales_2023_miles": 24.1},
+    {"region": "LAMBAYEQUE",     "victimizacion_2023": 24.7, "percepcion_inseguridad_2023": 84.1, "homicidios_100k_2023": 8.6,  "denuncias_patrimoniales_2023_miles": 13.8},
+    {"region": "LIMA",           "victimizacion_2023": 31.4, "percepcion_inseguridad_2023": 91.7, "homicidios_100k_2023": 8.9,  "denuncias_patrimoniales_2023_miles": 142.5},
+    {"region": "LORETO",         "victimizacion_2023": 19.2, "percepcion_inseguridad_2023": 78.4, "homicidios_100k_2023": 5.7,  "denuncias_patrimoniales_2023_miles": 6.3},
+    {"region": "MADRE DE DIOS",  "victimizacion_2023": 23.6, "percepcion_inseguridad_2023": 79.2, "homicidios_100k_2023": 12.8, "denuncias_patrimoniales_2023_miles": 1.7},
+    {"region": "MOQUEGUA",       "victimizacion_2023": 21.4, "percepcion_inseguridad_2023": 76.5, "homicidios_100k_2023": 4.7,  "denuncias_patrimoniales_2023_miles": 2.2},
+    {"region": "PASCO",          "victimizacion_2023": 18.6, "percepcion_inseguridad_2023": 74.3, "homicidios_100k_2023": 4.1,  "denuncias_patrimoniales_2023_miles": 1.4},
+    {"region": "PIURA",          "victimizacion_2023": 21.8, "percepcion_inseguridad_2023": 82.7, "homicidios_100k_2023": 11.5, "denuncias_patrimoniales_2023_miles": 16.9},
+    {"region": "PUNO",           "victimizacion_2023": 24.3, "percepcion_inseguridad_2023": 82.1, "homicidios_100k_2023": 4.6,  "denuncias_patrimoniales_2023_miles": 7.6},
+    {"region": "SAN MARTIN",     "victimizacion_2023": 17.8, "percepcion_inseguridad_2023": 75.6, "homicidios_100k_2023": 6.8,  "denuncias_patrimoniales_2023_miles": 4.9},
+    {"region": "TACNA",          "victimizacion_2023": 28.5, "percepcion_inseguridad_2023": 86.3, "homicidios_100k_2023": 7.2,  "denuncias_patrimoniales_2023_miles": 5.7},
+    {"region": "TUMBES",         "victimizacion_2023": 25.4, "percepcion_inseguridad_2023": 87.6, "homicidios_100k_2023": 24.7, "denuncias_patrimoniales_2023_miles": 3.1},
+    {"region": "UCAYALI",        "victimizacion_2023": 22.7, "percepcion_inseguridad_2023": 81.8, "homicidios_100k_2023": 13.5, "denuncias_patrimoniales_2023_miles": 5.2}
+  ],
+  "tendencia_nacional_victimizacion": [
+    {"anio": 2015, "valor": 30.8},
+    {"anio": 2016, "valor": 28.8},
+    {"anio": 2017, "valor": 26.4},
+    {"anio": 2018, "valor": 25.7},
+    {"anio": 2019, "valor": 26.2},
+    {"anio": 2020, "valor": 19.4},
+    {"anio": 2021, "valor": 19.2},
+    {"anio": 2022, "valor": 24.8},
+    {"anio": 2023, "valor": 26.4},
+    {"anio": 2024, "valor": 27.6}
+  ],
+  "tendencia_nacional_homicidios": [
+    {"anio": 2015, "valor": 7.2},
+    {"anio": 2016, "valor": 7.7},
+    {"anio": 2017, "valor": 7.8},
+    {"anio": 2018, "valor": 7.8},
+    {"anio": 2019, "valor": 7.6},
+    {"anio": 2020, "valor": 8.7},
+    {"anio": 2021, "valor": 8.6},
+    {"anio": 2022, "valor": 7.5},
+    {"anio": 2023, "valor": 8.2},
+    {"anio": 2024, "valor": 9.1}
+  ]
+}
